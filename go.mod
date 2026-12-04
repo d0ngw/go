@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.26.10
 
 require (
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/gomodule/redigo v1.9.3
 	github.com/json-iterator/go v1.1.12
 	github.com/stretchr/testify v1.12.1
